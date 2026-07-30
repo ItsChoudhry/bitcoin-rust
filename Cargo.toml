@@ -1,0 +1,3 @@
+[workspace]
+members = ["lib", "node", "miner", "wallet"]
+resolver = "2"
